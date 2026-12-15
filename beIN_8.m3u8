@@ -1,0 +1,10 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bein8-fhd" tvg-name="beIN Sports 8 FHD 1080p" group-title="beIN Sports | FHD 1080p",beIN Sports 8 - FHD 1080p
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://js.newjavalibrary.world:8080/assets/res2/java2/1382.css?x=/hls?.m3u8
+#EXTINF:-1 tvg-id="bein8-hd" tvg-name="beIN Sports 8 HD 720p" group-title="beIN Sports | HD 720p",beIN Sports 8 - HD 720p
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://js.newjavalibrary.world:8080/assets/res2/java2/1379.css?x=/hls?.m3u8
+#EXTINF:-1 tvg-id="bein8-sd" tvg-name="beIN Sports 8 SD 480p" group-title="beIN Sports | SD 480p",beIN Sports 8 - SD 480p
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://js.newjavalibrary.world:8080/assets/res2/java2/1376.css?x=/hls?.m3u8
