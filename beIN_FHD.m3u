@@ -1,0 +1,28 @@
+#EXTM3U
+#EXTINF:-1 group-title="beIN",beIN SPORTS 1 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 2 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 3 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 4 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 5 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 6 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 7 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 8 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 group-title="beIN",beIN SPORTS 9 FHD
+#EXTVLCOPT:http-user-agent=OSCARTV2021
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
