@@ -1,10 +1,10 @@
 #EXTM3U
 # Station: beIN Sport 8
-#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | FHD H265
+#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | 1080 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4170%26cat%3D333
-#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | HD H265
+#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | 720 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4965%26cat%3D332
-#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | SD H265
+#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | 480 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D154725%26cat%3D283
-#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | LOW H265
+#EXTINF:-1 group-title="BEIN 8", بي ان سبورت 8 | 360 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4171%26cat%3D331
