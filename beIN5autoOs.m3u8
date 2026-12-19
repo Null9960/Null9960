@@ -1,8 +1,8 @@
 #EXTM3U
 # Station: beIN Sport 5
-#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | FHD H265
+#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | 1080 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4136%26cat%3D333
-#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | HD H265
+#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | 720 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4123%26cat%3D332
-#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | LOW H265
+#EXTINF:-1 group-title="BEIN 5", بي ان سبورت 5 | 360 H265
 https://ostora-relay.afamia.workers.dev/?u=https%3A%2F%2Fabody.optikl.ink%2Fos%2Fmain.php%3Fid%3D4101%26cat%3D331
